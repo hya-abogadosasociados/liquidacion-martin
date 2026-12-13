@@ -250,7 +250,7 @@ function contratoHTML(){
   out.push(P('Yo, <b>'+CLIENT.nombre+'</b>, mayor de edad, identificado con la cédula de ciudadanía No. <b>'+CLIENT.cc+'</b>, declaro que recibí y revisé la presente liquidación, que comprendo cada uno de sus conceptos y valores, y que estoy de acuerdo con ella por un valor total de <b>CUATRO MILLONES CUATROCIENTOS OCHENTA MIL SETECIENTOS DIECISÉIS PESOS ($4.480.716) M/cte.</b>, por la totalidad de las acreencias laborales derivadas del contrato de trabajo celebrado con el señor GIAN LUIGI VELASCO SÁNCHEZ entre el 15 de noviembre de 2025 y el 19 de noviembre de 2026.','keep'));
   out.push(P('Acepto que dicho valor sea la base del acuerdo conciliatorio que se suscribirá entre las partes, en el cual se fijarán la forma y las fechas de pago. La presente aceptación no constituye recibo de pago ni paz y salvo, los cuales se otorgarán una vez se pague la suma indicada.','keep'));
   out.push(P('Firmado electrónicamente en Funza (Cundinamarca), el <span id="fechaCierre"></span>.','cierre keep'));
-  out.push('<div class="b sigrow keep" id="sigBlock">'
+  out.push('<div class="b sigrow" id="sigBlock">'
     + '<div class="sigcol"><div class="sigslot" id="sigSlot"></div><div class="sigline"></div><b>EL TRABAJADOR</b><br>'+CLIENT.nombre+'<br>C.C. '+CLIENT.cc+'<br>Celular '+CLIENT.cel+'</div>'
     + '<div class="sigcol"></div>'
     + '</div>');
